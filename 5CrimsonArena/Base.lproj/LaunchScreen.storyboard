@@ -13,7 +13,20 @@
                     <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
                         <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="LaunchEmblem" translatesAutoresizingMaskIntoConstraints="NO" id="A8r-4u-C0n">
+                                <rect key="frame" x="115.5" y="261.5" width="144" height="144"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="144" id="9pA-ey-GzT"/>
+                                    <constraint firstAttribute="height" secondItem="A8r-4u-C0n" secondAttribute="width" id="Zmb-8i-ORW"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" red="0.015686" green="0.003922" blue="0.019608" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="A8r-4u-C0n" firstAttribute="centerX" secondItem="Ze5-6b-2t3" secondAttribute="centerX" id="JeE-BB-6ja"/>
+                            <constraint firstItem="A8r-4u-C0n" firstAttribute="centerY" secondItem="Ze5-6b-2t3" secondAttribute="centerY" id="xVI-jk-gL6"/>
+                        </constraints>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                     </view>
                 </viewController>
@@ -22,4 +35,7 @@
             <point key="canvasLocation" x="53" y="375"/>
         </scene>
     </scenes>
+    <resources>
+        <image name="LaunchEmblem" width="432" height="432"/>
+    </resources>
 </document>

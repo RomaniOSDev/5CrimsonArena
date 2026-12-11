@@ -14,6 +14,25 @@
 		308A9B4830C97CE200ABA842 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 308A9B4E30C97CE200ABA842 /* Assets.xcassets */; };
 		308A9B4930C97CE200ABA842 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 308A9B5030C97CE200ABA842 /* LaunchScreen.storyboard */; };
 		308A9B4F30C97CE200ABA842 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 308A9B5130C97CE200ABA842 /* Main.storyboard */; };
+		A5C1000230C97CE200ABA841 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1000130C97CE200ABA841 /* Theme.swift */; };
+		A5C1000430C97CE200ABA841 /* PlayerCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1000330C97CE200ABA841 /* PlayerCard.swift */; };
+		A5C1000630C97CE200ABA841 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1000530C97CE200ABA841 /* GameState.swift */; };
+		A5C1000830C97CE200ABA841 /* AppBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1000730C97CE200ABA841 /* AppBackgroundView.swift */; };
+		A5C1000A30C97CE200ABA841 /* ScreenChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1000930C97CE200ABA841 /* ScreenChrome.swift */; };
+		A5C1000C30C97CE200ABA841 /* GameHUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1000B30C97CE200ABA841 /* GameHUDView.swift */; };
+		A5C1000E30C97CE200ABA841 /* TrophyMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1000D30C97CE200ABA841 /* TrophyMark.swift */; };
+		A5C1001030C97CE200ABA841 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1000F30C97CE200ABA841 /* OnboardingView.swift */; };
+		A5C1001230C97CE200ABA841 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1001130C97CE200ABA841 /* HomeView.swift */; };
+		A5C1001430C97CE200ABA841 /* ShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1001330C97CE200ABA841 /* ShopView.swift */; };
+		A5C1001630C97CE200ABA841 /* MatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1001530C97CE200ABA841 /* MatchView.swift */; };
+		A5C1001830C97CE200ABA841 /* TrophyRoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1001730C97CE200ABA841 /* TrophyRoomView.swift */; };
+		A5C1001D30C97CE200ABA841 /* TrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1001C30C97CE200ABA841 /* TrainingView.swift */; };
+		A5C1001F30C97CE200ABA841 /* TournamentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1001E30C97CE200ABA841 /* TournamentView.swift */; };
+		A5C1002230C97CE200ABA841 /* MatchPitchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1002130C97CE200ABA841 /* MatchPitchView.swift */; };
+		A5C1002D30C97CE200ABA841 /* SquadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1002C30C97CE200ABA841 /* SquadView.swift */; };
+		A5C1020230C97CE200ABA841 /* BarlowCondensed-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A5C1020130C97CE200ABA841 /* BarlowCondensed-ExtraBold.ttf */; };
+		A5C1020430C97CE200ABA841 /* Barlow-OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = A5C1020330C97CE200ABA841 /* Barlow-OFL.txt */; };
+		A5C1020630C97CE200ABA841 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C1020530C97CE200ABA841 /* SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -28,6 +47,25 @@
 		308A9B5330C97CE200ABA842 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		308A9B5430C97CE200ABA842 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		6D95BA2A6E383B049B8B98BA /* Pods-5CrimsonArena.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-5CrimsonArena.release.xcconfig"; path = "Target Support Files/Pods-5CrimsonArena/Pods-5CrimsonArena.release.xcconfig"; sourceTree = "<group>"; };
+		A5C1000130C97CE200ABA841 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		A5C1000330C97CE200ABA841 /* PlayerCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerCard.swift; sourceTree = "<group>"; };
+		A5C1000530C97CE200ABA841 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		A5C1000730C97CE200ABA841 /* AppBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBackgroundView.swift; sourceTree = "<group>"; };
+		A5C1000930C97CE200ABA841 /* ScreenChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenChrome.swift; sourceTree = "<group>"; };
+		A5C1000B30C97CE200ABA841 /* GameHUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameHUDView.swift; sourceTree = "<group>"; };
+		A5C1000D30C97CE200ABA841 /* TrophyMark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrophyMark.swift; sourceTree = "<group>"; };
+		A5C1000F30C97CE200ABA841 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		A5C1001130C97CE200ABA841 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A5C1001330C97CE200ABA841 /* ShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopView.swift; sourceTree = "<group>"; };
+		A5C1001530C97CE200ABA841 /* MatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchView.swift; sourceTree = "<group>"; };
+		A5C1001730C97CE200ABA841 /* TrophyRoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrophyRoomView.swift; sourceTree = "<group>"; };
+		A5C1001C30C97CE200ABA841 /* TrainingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingView.swift; sourceTree = "<group>"; };
+		A5C1001E30C97CE200ABA841 /* TournamentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TournamentView.swift; sourceTree = "<group>"; };
+		A5C1002130C97CE200ABA841 /* MatchPitchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchPitchView.swift; sourceTree = "<group>"; };
+		A5C1002C30C97CE200ABA841 /* SquadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquadView.swift; sourceTree = "<group>"; };
+		A5C1020130C97CE200ABA841 /* BarlowCondensed-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "BarlowCondensed-ExtraBold.ttf"; path = "Fonts/BarlowCondensed-ExtraBold.ttf"; sourceTree = "<group>"; };
+		A5C1020330C97CE200ABA841 /* Barlow-OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = "Barlow-OFL.txt"; path = "Fonts/Barlow-OFL.txt"; sourceTree = "<group>"; };
+		A5C1020530C97CE200ABA841 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -58,7 +96,13 @@
 				308A9B4B30C97CE200ABA842 /* SceneDelegate.swift */,
 				308A9B4C30C97CE200ABA842 /* ViewController.swift */,
 				308A9B4D30C97CE200ABA842 /* ContentView.swift */,
+				A5C1000130C97CE200ABA841 /* Theme.swift */,
+				A5C1001930C97CE200ABA841 /* Models */,
+				A5C1001A30C97CE200ABA841 /* Design */,
+				A5C1001B30C97CE200ABA841 /* Views */,
 				308A9B4E30C97CE200ABA842 /* Assets.xcassets */,
+				A5C1020330C97CE200ABA841 /* Barlow-OFL.txt */,
+				A5C1020130C97CE200ABA841 /* BarlowCondensed-ExtraBold.ttf */,
 				308A9B5030C97CE200ABA842 /* LaunchScreen.storyboard */,
 				308A9B5130C97CE200ABA842 /* Main.storyboard */,
 				308A9B5230C97CE200ABA842 /* Info.plist */,
@@ -87,8 +131,44 @@
 				1A8E4982A095F647684B7F04 /* Pods-5CrimsonArena.debug.xcconfig */,
 				6D95BA2A6E383B049B8B98BA /* Pods-5CrimsonArena.release.xcconfig */,
 			);
-			name = Pods;
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		A5C1001930C97CE200ABA841 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A5C1000330C97CE200ABA841 /* PlayerCard.swift */,
+				A5C1000530C97CE200ABA841 /* GameState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A5C1001A30C97CE200ABA841 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				A5C1000730C97CE200ABA841 /* AppBackgroundView.swift */,
+				A5C1000930C97CE200ABA841 /* ScreenChrome.swift */,
+				A5C1000B30C97CE200ABA841 /* GameHUDView.swift */,
+				A5C1000D30C97CE200ABA841 /* TrophyMark.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		A5C1001B30C97CE200ABA841 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A5C1000F30C97CE200ABA841 /* OnboardingView.swift */,
+				A5C1020530C97CE200ABA841 /* SettingsView.swift */,
+				A5C1001130C97CE200ABA841 /* HomeView.swift */,
+				A5C1001330C97CE200ABA841 /* ShopView.swift */,
+				A5C1001530C97CE200ABA841 /* MatchView.swift */,
+				A5C1001730C97CE200ABA841 /* TrophyRoomView.swift */,
+				A5C1001C30C97CE200ABA841 /* TrainingView.swift */,
+				A5C1002C30C97CE200ABA841 /* SquadView.swift */,
+				A5C1002130C97CE200ABA841 /* MatchPitchView.swift */,
+				A5C1001E30C97CE200ABA841 /* TournamentView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -136,8 +216,6 @@
 				Base,
 			);
 			mainGroup = 308A9B5630C97CE200ABA842;
-			minimizedProjectReferenceProxies = 0;
-			preferredProjectObjectVersion = 60;
 			productRefGroup = 308A9B5930C97CE200ABA842 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -153,6 +231,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				308A9B4830C97CE200ABA842 /* Assets.xcassets in Resources */,
+				A5C1020430C97CE200ABA841 /* Barlow-OFL.txt in Resources */,
+				A5C1020230C97CE200ABA841 /* BarlowCondensed-ExtraBold.ttf in Resources */,
 				308A9B4930C97CE200ABA842 /* LaunchScreen.storyboard in Resources */,
 				308A9B4F30C97CE200ABA842 /* Main.storyboard in Resources */,
 			);
@@ -194,6 +274,23 @@
 				308A9B4530C97CE200ABA842 /* SceneDelegate.swift in Sources */,
 				308A9B4630C97CE200ABA842 /* ViewController.swift in Sources */,
 				308A9B4730C97CE200ABA842 /* ContentView.swift in Sources */,
+				A5C1000230C97CE200ABA841 /* Theme.swift in Sources */,
+				A5C1000430C97CE200ABA841 /* PlayerCard.swift in Sources */,
+				A5C1000630C97CE200ABA841 /* GameState.swift in Sources */,
+				A5C1000830C97CE200ABA841 /* AppBackgroundView.swift in Sources */,
+				A5C1000A30C97CE200ABA841 /* ScreenChrome.swift in Sources */,
+				A5C1000C30C97CE200ABA841 /* GameHUDView.swift in Sources */,
+				A5C1000E30C97CE200ABA841 /* TrophyMark.swift in Sources */,
+				A5C1001030C97CE200ABA841 /* OnboardingView.swift in Sources */,
+				A5C1020630C97CE200ABA841 /* SettingsView.swift in Sources */,
+				A5C1001230C97CE200ABA841 /* HomeView.swift in Sources */,
+				A5C1001430C97CE200ABA841 /* ShopView.swift in Sources */,
+				A5C1001630C97CE200ABA841 /* MatchView.swift in Sources */,
+				A5C1001830C97CE200ABA841 /* TrophyRoomView.swift in Sources */,
+				A5C1001D30C97CE200ABA841 /* TrainingView.swift in Sources */,
+				A5C1002D30C97CE200ABA841 /* SquadView.swift in Sources */,
+				A5C1002230C97CE200ABA841 /* MatchPitchView.swift in Sources */,
+				A5C1001F30C97CE200ABA841 /* TournamentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -348,6 +445,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 5CrimsonArena/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fon Crimson Arena";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -358,7 +456,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-CrimsonArena";
+				PRODUCT_BUNDLE_IDENTIFIER = fon.arena.crimson;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -384,6 +482,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 5CrimsonArena/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fon Crimson Arena";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -394,7 +493,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-CrimsonArena";
+				PRODUCT_BUNDLE_IDENTIFIER = fon.arena.crimson;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -434,5 +533,4 @@
 /* End XCConfigurationList section */
 	};
 	rootObject = 308A9B5D30C97CE200ABA842 /* Project object */;
-	validationLevel = 0;
 }
